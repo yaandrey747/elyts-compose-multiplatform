@@ -23,8 +23,6 @@ Requires JDK 21, Android SDK 35, Gradle wrapper 8.12 (downloaded by the wrapper 
 - Static review found no active client request patterns or known credential literals in staged text; no live app API calls were made.
 - On 2026-12-23, official Gradle 8.12 with JDK 21 ran `./gradlew :composeApp:compileKotlinIosSimulatorArm64 --no-daemon`: **BUILD SUCCESSFUL**, 67 tasks executed. An initial offline attempt failed at dependency resolution; standard dependencies were then fetched from the configured public repositories.
 - Xcode 26.2 listed the iosApp target and scheme; project syntax validated using plutil. Xcode Debug build for generic iOS Simulator with `CODE_SIGNING_ALLOWED=NO`: **BUILD SUCCEEDED**. The resulting app uses bundle ID `org.example.catalogdemo`; the Gradle/Xcode build linked both ARM64 and x86_64 frameworks.
-- Installed only the neutral demo app on an existing iPhone 17 Pro simulator (iOS 26.2) and verified successful launch: the Swift host rendered the common Kotlin welcome UI with the Russian category choices “Женское” and “Мужское”. The actual screenshot, containing only neutral artwork and those category choices, is shown below. The deeper home/brands/product navigation has not been manually verified; Android build and launch have not been verified. This is not a production release.
-
-![Actual iOS Simulator welcome screen](docs/screenshots/ios-welcome.png)
+- Installed only the neutral demo app on an existing iPhone 17 Pro simulator (iOS 26.2) and verified successful launch: the Swift host rendered the common Kotlin welcome UI with the Russian category choices “Женское” and “Мужское”. The deeper home/brands/product navigation has not been manually verified; Android build and launch have not been verified. This is not a production release.
 
 Published as a portfolio code sample. No general open-source license is asserted. 
