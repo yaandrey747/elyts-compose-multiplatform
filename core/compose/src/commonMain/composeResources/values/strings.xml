@@ -1,0 +1,9 @@
+<resources>
+    <string name="view_collection">Смотреть коллекцию</string>
+
+    <string name="subscribe_product_bottom_sheet_title">Сообщить о поступлении</string>
+    <string name="subscribe_product_bs_title">Сообщить о поступлении</string>
+    <string name="subscribe_product_bs_description">Оставьте свою почту, чтобы мы сообщили,\nкогда товар будет в наличии</string>
+    <string name="subscribe_product_bs_agreement_first">Нажимая на кнопку, вы соглашаетесь с условиями\n</string>
+    <string name="subscribe_product_bs_agreement_second">политики конфиденциальности</string>
+</resources>

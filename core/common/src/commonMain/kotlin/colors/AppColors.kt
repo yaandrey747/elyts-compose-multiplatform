@@ -1,0 +1,128 @@
+package colors
+
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.graphics.Color
+
+fun getAppColors(
+    black: Color = Color(0xFF101820),
+    cyan: Color = Color(0xFF018CD5),
+    white: Color = Color(0xFFFFFFFF),
+    brand: Color = Color(0xFFBEA58A),
+    link: Color = Color(0xFF0078D2),
+    normal: Color = Color(0xFF56B9F2),
+    system: Color = Color(0xFFE4E8EC),
+    success: Color = Color(0xFF158943),
+    caution: Color = Color(0xFFF2C94C),
+    alert: Color = Color(0xFFFF3030),
+    critical: Color = Color(0xFF33000F),
+    linkMinor: Color = Color(0xFF1C5682),
+    grey: Color = Color(0xFF7F7F83),
+    transparent: Color = Color(0x00FFFFFF),
+
+    neutral: Color = Color(0xffffffff),
+    neutral20: Color = Color(0xffF4F5F6),
+    neutral50: Color = Color(0xffE3E5E8),
+    neutral100: Color = Color(0xffC8CCD1),
+    neutral200: Color = Color(0xff949BA5),
+    neutral300: Color = Color(0xff626D7B),
+    neutral400: Color = Color(0xff334354),
+    neutral500: Color = Color(0xff041D30),
+    neutral600: Color = Color(0xff061827),
+    neutral700: Color = Color(0xff07141F),
+
+    primary50: Color = Color(0xffECF3FB),
+    primary100: Color = Color(0xffDAE7F7),
+    primary300: Color = Color(0xff8BB8E6),
+    primary400: Color = Color(0xff5DA1DE),
+    primary500: Color = Color(0xff018CD5),
+    primary600: Color = Color(0xff186EA6),
+    primary700: Color = Color(0xff1C527A),
+
+    error500: Color = Color(0xFFA31111),
+    error100: Color = Color(0xFFEDCFCF),
+    error50: Color = Color(0xFFF6E7E7),
+
+    fillDefault900: Color = Color(0xFF121214),
+): AppColors {
+    return AppColors(
+        black = black,
+        cyan = cyan,
+        white = white,
+        brand = brand,
+        link = link,
+        normal = normal,
+        system = system,
+        success = success,
+        caution = caution,
+        alert = alert,
+        critical = critical,
+        linkMinor = linkMinor,
+        grey = grey,
+        transparent = transparent,
+        neutral = neutral,
+        neutral20 = neutral20,
+        neutral50 = neutral50,
+        neutral100 = neutral100,
+        neutral200 = neutral200,
+        neutral300 = neutral300,
+        neutral400 = neutral400,
+        neutral500 = neutral500,
+        neutral600 = neutral600,
+        neutral700 = neutral700,
+        primary50 = primary50,
+        primary100 = primary100,
+        primary300 = primary300,
+        primary400 = primary400,
+        primary500 = primary500,
+        primary600 = primary600,
+        primary700 = primary700,
+        error500 = error500,
+        error100 = error100,
+        error50 = error50,
+        fillDefault900 = fillDefault900
+    )
+}
+
+class AppColors(
+    val black: Color = Color(0xFF101820),
+    val cyan: Color = Color(0xFF018CD5),
+    val white: Color = Color(0xFFFFFFFF),
+    val brand: Color = Color(0xFFBEA58A),
+    val link: Color = Color(0xFF0078D2),
+    val normal: Color = Color(0xFF56B9F2),
+    val system: Color = Color(0xFFE4E8EC),
+    val success: Color = Color(0xFF158943),
+    val caution: Color = Color(0xFFF2C94C),
+    val alert: Color = Color(0xFFFF3030),
+    val critical: Color = Color(0xFF33000F),
+    val linkMinor: Color = Color(0xFF1C5682),
+    val grey: Color = Color(0xFF7F7F83),
+    val transparent: Color = Color(0x00FFFFFF),
+
+    val neutral: Color = Color(0xffffffff),
+    val neutral20: Color = Color(0xffF4F5F6),
+    val neutral50: Color = Color(0xffE3E5E8),
+    val neutral100: Color = Color(0xffC8CCD1),
+    val neutral200: Color = Color(0xff949BA5),
+    val neutral300: Color = Color(0xff626D7B),
+    val neutral400: Color = Color(0xff334354),
+    val neutral500: Color = Color(0xff041D30),
+    val neutral600: Color = Color(0xff061827),
+    val neutral700: Color = Color(0xff07141F),
+
+    val primary50: Color = Color(0xffECF3FB),
+    val primary100: Color = Color(0xffDAE7F7),
+    val primary300: Color = Color(0xff8BB8E6),
+    val primary400: Color = Color(0xff5DA1DE),
+    val primary500: Color = Color(0xff018CD5),
+    val primary600: Color = Color(0xff186EA6),
+    val primary700: Color = Color(0xff1C527A),
+
+    val error500: Color = Color(0xFFA31111),
+    val error100: Color = Color(0xFFEDCFCF),
+    val error50: Color = Color(0xFFF6E7E7),
+
+    val fillDefault900: Color = Color(0xFF121214),
+)
+
+val LocalColorProvider = staticCompositionLocalOf { getAppColors() }

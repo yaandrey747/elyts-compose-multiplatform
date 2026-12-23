@@ -1,0 +1,26 @@
+<resources>
+    <string name="color">Цвет:</string>
+    <string name="additional_info_title">Нашли дешевле?</string>
+    <string name="additional_info_description_text">Отправьте нам ссылку на скриншот на идентичный товар в </string>
+    <string name="additional_info_description_link">WhatsApp</string>
+    <string name="additional_info_help">Нужна помощь? Мы рады вам ответить!</string>
+    <string name="product_code">Код %1$s</string>
+    <string name="product_screen_cashback_text">Кэшбек до %1$s</string>
+    <string name="product_screen_info_tab_detail">Детали</string>
+    <string name="product_screen_info_tab_description">Описание</string>
+    <string name="product_screen_info_tab_delivery_and_return">Доставка и возврат</string>
+    <string name="product_screen_split_title">Как оплатить частями?</string>
+    <string name="product_screen_split_description"><![CDATA[Заказ до 150 000 ₽ вы можете оплатить равными частями. Разбейте платеж на 2, 4 или 6 равных частей.]]></string>
+    <string name="its_clear">Понятно</string>
+    <string name="subscribe_to_notice">Подписаться на уведомления</string>
+    <string name="product_screen_added_to_basket_title">Товар добавлен в корзину</string>
+    <string name="product_screen_continue_shopping">Продолжить покупки</string>
+    <string name="product_screen_size">Размер: %1$s</string>
+    <string name="product_screen_what_you_want_know">Хотите узнать больше?</string>
+    <string name="product_screen_read_delivery_terms">Читать условия доставки</string>
+    <string name="product_screen_read_return_terms">Читать условия возврата</string>
+    <string name="product_screen_go_to_basket">Перейти в корзину</string>
+    <string name="product_Screen_what_to_where_with">С чем носить?</string>
+    <string name="product_screen_in_reserve">Товар в резерве</string>
+    <string name="product_screen_in_reserve_description">Подпишитесь, чтобы не пропустить его\nвозвращение.</string>
+</resources>
